@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_llm_readonly" model="res.groups">
+        <field name="name">LLM Assistant / Read-Only API</field>
+        <field name="comment">Grants read (and only read) access to the sales, inventory and invoicing
+models queried by the LLM conversational assistant (T25). Assign it, together with
+"Internal User" only, to a dedicated API user.</field>
+    </record>
+</odoo>

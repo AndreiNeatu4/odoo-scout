@@ -1,0 +1,6 @@
+openai>=1.40
+anthropic>=0.40
+streamlit>=1.38
+python-dotenv>=1.0
+pytest>=8.0
+matplotlib>=3.8

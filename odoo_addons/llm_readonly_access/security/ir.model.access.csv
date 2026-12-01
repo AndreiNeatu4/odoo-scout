@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_llm_sale_order,llm.sale.order,sale.model_sale_order,group_llm_readonly,1,0,0,0
+access_llm_sale_order_line,llm.sale.order.line,sale.model_sale_order_line,group_llm_readonly,1,0,0,0
+access_llm_account_move,llm.account.move,account.model_account_move,group_llm_readonly,1,0,0,0
+access_llm_account_move_line,llm.account.move.line,account.model_account_move_line,group_llm_readonly,1,0,0,0
+access_llm_account_payment_term,llm.account.payment.term,account.model_account_payment_term,group_llm_readonly,1,0,0,0
+access_llm_account_journal,llm.account.journal,account.model_account_journal,group_llm_readonly,1,0,0,0
+access_llm_account_tax,llm.account.tax,account.model_account_tax,group_llm_readonly,1,0,0,0
+access_llm_stock_picking,llm.stock.picking,stock.model_stock_picking,group_llm_readonly,1,0,0,0
+access_llm_stock_move,llm.stock.move,stock.model_stock_move,group_llm_readonly,1,0,0,0
+access_llm_stock_picking_type,llm.stock.picking.type,stock.model_stock_picking_type,group_llm_readonly,1,0,0,0
+access_llm_stock_warehouse,llm.stock.warehouse,stock.model_stock_warehouse,group_llm_readonly,1,0,0,0
+access_llm_stock_orderpoint,llm.stock.warehouse.orderpoint,stock.model_stock_warehouse_orderpoint,group_llm_readonly,1,0,0,0
